@@ -12,8 +12,8 @@ Run with:
     --objective atpm
 
 Input:  models/06_community_TPS/enzyme_constrained_tps/ecMMU1868-TPS.mat
-        results/08_lactate_envelopes_ANLS/02_kcat_bootstrap/kcat_parameter_sheet.xlsx
-Output: results/08_lactate_envelopes_ANLS/02_kcat_bootstrap/kcat_bootstrap_<objective>.xlsx
+        results/08_ANLS_lactate_coupling/02_kcat_bootstrap/kcat_parameter_sheet.xlsx
+Output: results/08_ANLS_lactate_coupling/02_kcat_bootstrap/kcat_bootstrap_<objective>.xlsx
 """
 
 import os
@@ -26,7 +26,7 @@ from pathlib import Path
 # Paths
 SCRIPT_DIR = Path(__file__).resolve().parent
 REPO_ROOT = SCRIPT_DIR.parents[2]
-RESULTS = REPO_ROOT / "results" / "08_lactate_envelopes_ANLS" / "02_kcat_bootstrap"
+RESULTS = REPO_ROOT / "results" / "08_ANLS_lactate_coupling" / "02_kcat_bootstrap"
 MAT_MODEL = REPO_ROOT / "models" / "06_community_TPS" / "enzyme_constrained_tps" / "ecMMU1868-TPS.mat"
 PARAMS = RESULTS / "kcat_parameter_sheet.xlsx"
 

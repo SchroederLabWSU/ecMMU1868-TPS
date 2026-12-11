@@ -13,7 +13,7 @@ since the model file is too large for GitHub. Or run the .m files in
 code/07_steadyCom_community/02_ec_TPS_community to generate it locally.
 
 Input:  models/06_community_TPS/enzyme_constrained_tps/ecMMU1868-TPS.mat
-Output: results/08_lactate_envelopes_ANLS/01_envelopes/lactate_envelopes_ecMMU1868-TPS.xlsx
+Output: results/08_ANLS_lactate_coupling/01_envelopes/lactate_envelopes_ecMMU1868-TPS.xlsx
 """
 
 import sys
@@ -24,7 +24,7 @@ from pathlib import Path
 # Paths
 SCRIPT_DIR = Path(__file__).resolve().parent
 REPO_ROOT = SCRIPT_DIR.parents[2]
-RESULTS = REPO_ROOT / "results" / "08_lactate_envelopes_ANLS" / "01_envelopes"
+RESULTS = REPO_ROOT / "results" / "08_ANLS_lactate_coupling" / "01_envelopes"
 MAT_MODEL = REPO_ROOT / "models" / "06_community_TPS" / "enzyme_constrained_tps" / "ecMMU1868-TPS.mat"
 OUTPUT_XLSX = RESULTS / "lactate_envelopes_ecMMU1868-TPS.xlsx"
 

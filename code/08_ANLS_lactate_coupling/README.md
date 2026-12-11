@@ -28,7 +28,7 @@ Quantifies enzyme allocation and protein-budget redistribution across the protei
 Is the helper function for loading MATLAB v7.3 community models into COBRApy.
 
 
-Outputs: Results go to results/08_lactate_envelopes_ANLS:
+Outputs: Results go to results/08_ANLS_lactate_coupling:
 
 01_envelopes
 1. lactate_envelopes_iMMU1868-TPS.xlsx - stoichiometric envelope data.

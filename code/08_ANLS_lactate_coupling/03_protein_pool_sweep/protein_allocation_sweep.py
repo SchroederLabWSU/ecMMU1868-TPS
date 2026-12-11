@@ -7,7 +7,7 @@ measures how protein-budget composition changes between bounds.
 Per-enzyme usage is taken from the GECKO usage reactions: <CELL>_usage_prot_<UniProt>.
 
 Input:  models/06_community_TPS/enzyme_constrained_tps/ecMMU1868-TPS.mat
-Output: results/08_lactate_envelopes_ANLS/03_protein_pool_sweep/protein_allocation_sweep.xlsx
+Output: results/08_ANLS_lactate_coupling/03_protein_pool_sweep/protein_allocation_sweep.xlsx
 """
 
 import sys
@@ -21,7 +21,7 @@ from cobra.flux_analysis import pfba
 # Paths
 SCRIPT_DIR = Path(__file__).resolve().parent
 REPO_ROOT = SCRIPT_DIR.parents[2]
-RESULTS = REPO_ROOT / "results" / "08_lactate_envelopes_ANLS" / "03_protein_pool_sweep"
+RESULTS = REPO_ROOT / "results" / "08_ANLS_lactate_coupling" / "03_protein_pool_sweep"
 MAT_MODEL = REPO_ROOT / "models" / "06_community_TPS" / "enzyme_constrained_tps" / "ecMMU1868-TPS.mat"
 OUTPUT_XLSX = RESULTS / "protein_allocation_sweep.xlsx"
 
